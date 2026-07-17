@@ -1,0 +1,187 @@
+{% extends "base.html" %} 
+{% block title %} 
+Главная 
+{% endblock %} 
+{% block content %}
+
+<!-- Уникальный модуль новостей, защищенный от конфликтов стилей -->
+    <section class="crb-news-module">
+      <div class="crb-news-wrapper">
+        <!-- Заголовок модуля и сортировка -->
+        <div class="crb-news-top-bar">
+          <div class="crb-news-heading">
+            <h2>Новости</h2>
+            <p>
+              Актуальная информация о работе больницы, мероприятиях, изменениях
+              в графике и полезные советы для пациентов.
+            </p>
+          </div>
+          <!-- <div class="crb-news-filter">
+            <span>Сортировка:</span>
+            <select class="crb-news-select">
+              <option value="new">Сначала новые</option>
+              <option value="old">Сначала старые</option>
+            </select>
+          </div> -->
+        </div>
+
+        <!-- Лента карточек -->
+        <div class="crb-news-grid">
+          <!-- Карточка 1 -->
+          <article class="crb-news-item">
+            <div class="crb-news-cover">
+              <img src="https://unsplash.com" alt="График работы" />
+            </div>
+            <div class="crb-news-info">
+              <div class="crb-news-meta">
+                <span class="crb-news-tag tag-blue">Объявление</span>
+                <time datetime="2026-07-15">15.07.2026</time>
+              </div>
+              <h3>Изменение графика работы поликлиники</h3>
+              <p>
+                Уважаемые пациенты! Обращаем ваше внимание на изменение графика
+                работы поликлиники в летний период.
+              </p>
+              <a href="#" class="crb-news-link">
+                <span>Подробнее</span>
+                <svg
+                  class="link-arrow"
+                  viewBox="0 0 24 24"
+                  xmlns="http://w3.org"
+                >
+                  <path
+                    d="M5 12h14M12 5l7 7-7 7"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    fill="none"
+                  />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Карточка 2 -->
+          <article class="crb-news-item">
+            <div class="crb-news-cover">
+              <img src="https://unsplash.com" alt="Обучение пациентов" />
+            </div>
+            <div class="crb-news-info">
+              <div class="crb-news-meta">
+                <span class="crb-news-tag tag-green">Мероприятия</span>
+                <time datetime="2026-07-12">12.07.2026</time>
+              </div>
+              <h3>Школа сахарного диабета: новое занятие</h3>
+              <p>
+                Приглашаем пациентов с сахарным диабетом на занятие «Питание и
+                контроль уровня сахара в крови». Участие бесплатное.
+              </p>
+              <a href="#" class="crb-news-link">
+                <span>Подробнее</span>
+                <svg
+                  class="link-arrow"
+                  viewBox="0 0 24 24"
+                  xmlns="http://w3.org"
+                >
+                  <path
+                    d="M5 12h14M12 5l7 7-7 7"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    fill="none"
+                  />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Карточка 3 -->
+          <article class="crb-news-item">
+            <div class="crb-news-cover">
+              <img src="https://unsplash.com" alt="Профилактика заболеваний" />
+            </div>
+            <div class="crb-news-info">
+              <div class="crb-news-meta">
+                <span class="crb-news-tag tag-purple">Профилактика</span>
+                <time datetime="2026-07-08">08.07.2026</time>
+              </div>
+              <h3>Неделя профилактики сердечно-сосудистых заболеваний</h3>
+              <p>
+                С 10 по 16 июля проходит неделя профилактики сердечно-сосудистых
+                заболеваний. Пройдите бесплатное обследование!
+              </p>
+              <a href="#" class="crb-news-link">
+                <span>Подробнее</span>
+                <svg
+                  class="link-arrow"
+                  viewBox="0 0 24 24"
+                  xmlns="http://w3.org"
+                >
+                  <path
+                    d="M5 12h14M12 5l7 7-7 7"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    fill="none"
+                  />
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Навигация по страницам -->
+        <nav class="crb-news-nav" aria-label="Постраничная навигация">
+          <!-- Стрелка назад -->
+          <a href="#" class="crb-news-page crb-news-arrow">
+            <svg
+              xmlns="http://w3.org"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="2"
+              stroke="currentColor"
+              width="16"
+              height="16"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M15.75 19.5L8.25 12l7.5-7.5"
+              />
+            </svg>
+          </a>
+
+          <!-- Номера страниц -->
+          <a href="#" class="crb-news-page crb-news-active">1</a>
+          <a href="#" class="crb-news-page">2</a>
+          <a href="#" class="crb-news-page">3</a>
+          <a href="#" class="crb-news-page">4</a>
+          <span class="crb-news-page crb-news-dots">...</span>
+          <a href="#" class="crb-news-page">8</a>
+
+          <!-- Стрелка вперед -->
+          <a href="#" class="crb-news-page crb-news-arrow">
+            <svg
+              xmlns="http://w3.org"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="2"
+              stroke="currentColor"
+              width="16"
+              height="16"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M8.25 4.5l7.5 7.5-7.5 7.5"
+              />
+            </svg>
+          </a>
+        </nav>
+      </div>
+    </section>
+
+{% endblock %}

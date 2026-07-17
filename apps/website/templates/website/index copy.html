@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Главная</title>
+  </head>
+  <body>
+    <!-- Хедер -->
+    <header class="main-header">
+      <div class="header-container">
+        <!-- Логотип и Название -->
+        <div class="header-brand">
+          <div class="logo-placeholder"></div>
+          <div class="brand-text">
+            <h1 class="brand-title">ЧИТИНСКАЯ ЦРБ</h1>
+            <p class="brand-subtitle">
+              Государственное учреждение здравоохранения
+            </p>
+          </div>
+        </div>
+
+        <!-- Контакты и Инструменты -->
+        <div class="header-info">
+          <!-- Адрес -->
+          <div class="info-block">
+            <svg
+              class="info-icon-svg"
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 512 512"
+            >
+              <g id="_01_align_center">
+                <path
+                  d="M255.104,512.171l-14.871-12.747C219.732,482.258,40.725,327.661,40.725,214.577c0-118.398,95.981-214.379,214.379-214.379 s214.379,95.981,214.379,214.379c0,113.085-179.007,267.682-199.423,284.932L255.104,512.171z M255.104,46.553 c-92.753,0.105-167.918,75.27-168.023,168.023c0,71.042,110.132,184.53,168.023,236.473 c57.892-51.964,168.023-165.517,168.023-236.473C423.022,121.823,347.858,46.659,255.104,46.553z"
+                />
+                <path
+                  d="M255.104,299.555c-46.932,0-84.978-38.046-84.978-84.978s38.046-84.978,84.978-84.978s84.978,38.046,84.978,84.978 S302.037,299.555,255.104,299.555z M255.104,172.087c-23.466,0-42.489,19.023-42.489,42.489s19.023,42.489,42.489,42.489 s42.489-19.023,42.489-42.489S278.571,172.087,255.104,172.087z"
+                />
+              </g>
+            </svg>
+            <div class="info-text">
+              <span>г. Чита, ул. Ленинградская, 57</span>
+            </div>
+          </div>
+
+          <!-- Телефон и Время работы -->
+          <div class="info-block">
+            <svg
+              class="info-icon-svg"
+              xmlns="http://www.w3.org/2000/svg"
+              id="Layer_1"
+              data-name="Layer 1"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M13,1a1,1,0,0,1,1-1A10.011,10.011,0,0,1,24,10a1,1,0,0,1-2,0,8.009,8.009,0,0,0-8-8A1,1,0,0,1,13,1Zm1,5a4,4,0,0,1,4,4,1,1,0,0,0,2,0,6.006,6.006,0,0,0-6-6,1,1,0,0,0,0,2Zm9.093,10.739a3.1,3.1,0,0,1,0,4.378l-.91,1.049c-8.19,7.841-28.12-12.084-20.4-20.3l1.15-1A3.081,3.081,0,0,1,7.26.906c.031.031,1.884,2.438,1.884,2.438a3.1,3.1,0,0,1-.007,4.282L7.979,9.082a12.781,12.781,0,0,0,6.931,6.945l1.465-1.165a3.1,3.1,0,0,1,4.281-.006S23.062,16.708,23.093,16.739Zm-1.376,1.454s-2.393-1.841-2.424-1.872a1.1,1.1,0,0,0-1.549,0c-.027.028-2.044,1.635-2.044,1.635a1,1,0,0,1-.979.152A15.009,15.009,0,0,1,5.9,9.3a1,1,0,0,1,.145-1S7.652,6.282,7.679,6.256a1.1,1.1,0,0,0,0-1.549c-.031-.03-1.872-2.425-1.872-2.425a1.1,1.1,0,0,0-1.51.039l-1.15,1C-2.495,10.105,14.776,26.418,20.721,20.8l.911-1.05A1.121,1.121,0,0,0,21.717,18.193Z"
+              />
+            </svg>
+            <div class="info-text">
+              <a href="tel:+73022211180" class="phone-link"
+                >+7 (3022) 21-11-80</a
+              >
+              <span class="schedule">Пн-Пт: 8:00 - 17:15</span>
+              <span class="schedule">Сб: 9:00 - 15:00</span>
+            </div>
+          </div>
+
+          <!-- Версия для слабовидящих -->
+          <button class="accessibility-btn">
+            <svg
+              class="info-icon-svg"
+              xmlns="http://www.w3.org/2000/svg"
+              id="Outline"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M23.271,9.419C21.72,6.893,18.192,2.655,12,2.655S2.28,6.893.729,9.419a4.908,4.908,0,0,0,0,5.162C2.28,17.107,5.808,21.345,12,21.345s9.72-4.238,11.271-6.764A4.908,4.908,0,0,0,23.271,9.419Zm-1.705,4.115C20.234,15.7,17.219,19.345,12,19.345S3.766,15.7,2.434,13.534a2.918,2.918,0,0,1,0-3.068C3.766,8.3,6.781,4.655,12,4.655s8.234,3.641,9.566,5.811A2.918,2.918,0,0,1,21.566,13.534Z"
+              />
+              <path
+                d="M12,7a5,5,0,1,0,5,5A5.006,5.006,0,0,0,12,7Zm0,8a3,3,0,1,1,3-3A3,3,0,0,1,12,15Z"
+              />
+            </svg>
+            <span>Версия для слабовидящих</span>
+          </button>
+
+          <!-- Личный кабинет -->
+          <a href="#" class="login-btn">
+            <svg
+              class="login-icon-svg"
+              xmlns="http://www.w3.org/2000/svg"
+              id="Outline"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M12,12A6,6,0,1,0,6,6,6.006,6.006,0,0,0,12,12ZM12,2A4,4,0,1,1,8,6,4,4,0,0,1,12,2Z"
+              />
+              <path
+                d="M12,14a9.01,9.01,0,0,0-9,9,1,1,0,0,0,2,0,7,7,0,0,1,14,0,1,1,0,0,0,2,0A9.01,9.01,0,0,0,12,14Z"
+              />
+            </svg>
+            <span>Войти в кабинет</span>
+          </a>
+        </div>
+      </div>
+    </header>
+    <!-- Панель с вкладками -->
+    <nav class="main-nav">
+      <div class="nav-container">
+        <!-- Список пунктов меню -->
+        <ul class="nav-menu">
+          <!-- Пункт 1: Активная ссылка (с нижним синим подчеркиванием) -->
+          <li class="nav-item active">
+            <a href="#" class="nav-link">Главная</a>
+          </li>
+
+          <!-- Пункт 2: С выпадающим меню (Сведения) -->
+          <li class="nav-item has-dropdown">
+            <a href="#" class="nav-link">
+              Сведения
+              <svg class="arrow-icon" viewBox="0 0 24 24" xmlns="http://w3.org">
+                <path d="M7 10l5 5 5-5z" />
+              </svg>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a href="#">О больнице</a></li>
+              <li><a href="#">Руководство</a></li>
+              <li><a href="#">Контакты и реквизиты</a></li>
+              <li><a href="#">Вакансии</a></li>
+            </ul>
+          </li>
+
+          <!-- Пункт 3: С выпадающим меню (Пациентам) -->
+          <li class="nav-item has-dropdown">
+            <a href="#" class="nav-link">
+              Пациентам
+              <svg class="arrow-icon" viewBox="0 0 24 24" xmlns="http://w3.org">
+                <path d="M7 10l5 5 5-5z" />
+              </svg>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a href="#">Правила госпитализации</a></li>
+              <li><a href="#">Расписание приема</a></li>
+              <li><a href="#">Памятки и статьи</a></li>
+            </ul>
+          </li>
+
+          <!-- Пункт 4: С выпадающим меню (Услуги) -->
+          <li class="nav-item has-dropdown">
+            <a href="#" class="nav-link">
+              Услуги
+              <svg class="arrow-icon" viewBox="0 0 24 24" xmlns="http://w3.org">
+                <path d="M7 10l5 5 5-5z" />
+              </svg>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a href="#">Бесплатная медпомощь</a></li>
+              <li><a href="#">Платные услуги</a></li>
+              <li><a href="#">Диспансеризация</a></li>
+            </ul>
+          </li>
+
+          <!-- Обычные пункты без выпадающих панелей -->
+          <li class="nav-item"><a href="#" class="nav-link">Специалисты</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Новости</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Школа СД</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Контакты</a></li>
+        </ul>
+
+        <!-- Поисковая строка справа -->
+        <div class="nav-search">
+          <input type="text" placeholder="Поиск по сайту..." />
+          <button type="submit" class="search-btn">
+            <svg viewBox="0 0 24 24" xmlns="http://w3.org">
+              <path
+                d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </nav>
+    <!-- Баннер -->
+    <section class="hero-banner">
+      <!-- Путь к вашей цельной картинке задается в CSS для этого контейнера -->
+      <div class="banner-container">
+        <!-- Левая текстовая часть, которая ложится поверх белой зоны фона -->
+        <div class="banner-content">
+          <h2 class="banner-title">
+            Качественная медицинская помощь для каждого
+          </h2>
+          <p class="banner-description">
+            Современное оборудование, профессиональные врачи и индивидуальный
+            подход к каждому пациенту.
+          </p>
+          <div class="banner-actions">
+            <a href="#" class="btn-primary">
+              <svg class="btn-icon" viewBox="0 0 24 24" xmlns="http://w3.org">
+                <path
+                  d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2zm-7 5H7v2h5v-2zm4 0h-2v2h2v-2zm-4 4H7v2h5v-2zm4 0h-2v2h2v-2z"
+                />
+              </svg>
+              <span>Выбрать услугу</span>
+            </a>
+            <a href="#" class="btn-secondary">
+              <svg class="btn-icon" viewBox="0 0 24 24" xmlns="http://w3.org">
+                <path
+                  d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"
+                />
+              </svg>
+              <span>Личный кабинет</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Новости -->
+    <section class="news-section">
+      <div class="news-container">
+        <!-- Заголовок секции со ссылкой -->
+        <div class="news-header">
+          <h3 class="section-title">Новости</h3>
+          <a href="#" class="all-news-link">
+            <span>Все новости</span>
+            <svg class="link-arrow" viewBox="0 0 24 24" xmlns="http://w3.org">
+              <path
+                d="M5 12h14M12 5l7 7-7 7"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                fill="none"
+              />
+            </svg>
+          </a>
+        </div>
+
+        <!-- Сетка карточек -->
+        <div class="news-grid">
+          <!-- Карточка 1 -->
+          <article class="news-card">
+            <div class="card-image">
+              <img src="news1.jpg" alt="Малярия" />
+            </div>
+            <div class="card-content">
+              <span class="card-date">18 июня 2026</span>
+              <h4 class="card-title">Малярия</h4>
+              <p class="card-text">
+                Малярия — это опасное паразитарное заболевание, передающееся
+                через укусы инфицированных комаров рода...
+              </p>
+              <a href="#" class="read-more">
+                <span>Читать полностью</span>
+                <svg
+                  class="inline-arrow"
+                  viewBox="0 0 24 24"
+                  xmlns="http://w3.org"
+                >
+                  <path
+                    d="M5 12h14M12 5l7 7-7 7"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    fill="none"
+                  />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Карточка 2 -->
+          <article class="news-card">
+            <div class="card-image">
+              <img src="news2.jpg" alt="Клещ" />
+            </div>
+            <div class="card-content">
+              <span class="card-date">11 июня 2026</span>
+              <h4 class="card-title">Клещ. Ищут тех, кто послаще...</h4>
+              <p class="card-text">
+                Директор Читинской противочумной станции Александр Мошкин
+                рассказал телеканалу «Забайкалье», что клещи реагируют...
+              </p>
+              <a href="#" class="read-more">
+                <span>Читать полностью</span>
+                <svg
+                  class="inline-arrow"
+                  viewBox="0 0 24 24"
+                  xmlns="http://w3.org"
+                >
+                  <path
+                    d="M5 12h14M12 5l7 7-7 7"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    fill="none"
+                  />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Карточка 3 -->
+          <article class="news-card">
+            <div class="card-image">
+              <img src="news3.jpg" alt="Всемирный день без табака" />
+            </div>
+            <div class="card-content">
+              <span class="card-date">29 мая 2026</span>
+              <h4 class="card-title">Всемирный день без табака</h4>
+              <p class="card-text">
+                Акция направлена на привлечение внимания мировой общественности
+                к проблеме табачной эпидемии...
+              </p>
+              <a href="#" class="read-more">
+                <span>Читать полностью</span>
+                <svg
+                  class="inline-arrow"
+                  viewBox="0 0 24 24"
+                  xmlns="http://w3.org"
+                >
+                  <path
+                    d="M5 12h14M12 5l7 7-7 7"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    fill="none"
+                  />
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- Подвал -->
+    <footer class="main-footer">
+      <div class="footer-container">
+        <!-- Колонка 1: Бренд и копирайт -->
+        <div class="footer-column brand-column">
+          <div class="footer-brand-header">
+            <div class="footer-logo-placeholder"></div>
+            <h4 class="footer-brand-title">ЧИТИНСКАЯ ЦРБ</h4>
+          </div>
+          <p class="footer-brand-subtitle">
+            Государственное учреждение здравоохранения
+          </p>
+          <span class="footer-copy">© 2026 Все права защищены</span>
+        </div>
+
+        <!-- Колонка 2: Адрес -->
+        <div class="footer-column">
+          <h5 class="footer-heading">Адрес</h5>
+          <p class="footer-text">г. Чита, ул. Ленинградская, 57</p>
+        </div>
+
+        <!-- Колонка 3: Контакты -->
+        <div class="footer-column">
+          <h5 class="footer-heading">Контакты</h5>
+          <div class="footer-contacts">
+            <a href="tel:+73022211180" class="footer-link-tel"
+              >+7 (3022) 21-11-80</a
+            >
+            <p class="footer-schedule">
+              Пн-Пт: 8:00 - 17:15<br />Сб: 9:00 - 15:00
+            </p>
+            <a href="mailto:4it_crb@inbox.ru" class="footer-email"
+              >e-mail: 4it_crb@inbox.ru</a
+            >
+          </div>
+        </div>
+
+        <!-- Колонка 4: Пациентам -->
+        <div class="footer-column">
+          <h5 class="footer-heading">Пациентам</h5>
+          <ul class="footer-menu">
+            <li><a href="#">Запись на приём</a></li>
+            <li><a href="#">Платные услуги</a></li>
+            <li><a href="#">Результаты анализов</a></li>
+            <li><a href="#">Личный кабинет</a></li>
+          </ul>
+        </div>
+
+        <!-- Колонка 5: Полезное -->
+        <div class="footer-column">
+          <h5 class="footer-heading">Полезное</h5>
+          <ul class="footer-menu">
+            <li><a href="#">Карта сайта</a></li>
+            <li><a href="#">Версия для слабовидящих</a></li>
+            <li><a href="#">Политика конфиденциальности</a></li>
+            <li><a href="#">Обратная связь</a></li>
+          </ul>
+        </div>
+
+        <!-- Иконка соцсети ВК справа внизу -->
+        <a
+          href="https://vk.com/club216681175"
+          target="_blank"
+          class="footer-social-vk"
+          aria-label="Мы во ВКонтакте"
+        >
+          <svg viewBox="0 0 24 24" xmlns="http://w3.org">
+            <path
+              d="M15.023 2H8.977C4.12 2 2 4.12 2 8.977v6.046C2 19.88 4.12 22 8.977 22h6.046C19.88 22 22 19.88 22 15.023V8.977C22 4.12 19.88 2 15.023 2Zm2.956 13.882c.49.47.535.688.046 1.15-.466.44-1.282.434-1.921.434h-.543c-.452 0-.853-.217-1.127-.582a8.674 8.674 0 0 1-1.077-1.745c-.173-.342-.352-.442-.55-.442-.239 0-.441.139-.5.589a4.851 4.851 0 0 1-.09 1.1c-.07.466-.341.636-.884.636a4.43 4.43 0 0 1-2.9-1.579A7.839 7.839 0 0 1 6.012 11.2c-.22-.505-.05-.765.485-.765h1.22c.394 0 .611.196.722.513.56 1.547 1.259 2.766 1.833 2.766.216 0 .341-.122.341-.588V11.83c-.063-.895-.536-.967-.536-1.31 0-.173.136-.341.442-.341h1.936c.338 0 .46.177.46.54v2.308c0 .26.113.344.205.344.188 0 .332-.09.643-.4l1.396-2.186c.135-.246.335-.417.728-.417h1.22c.465 0 .62.2.49.62-.23.633-1.635 2.646-1.635 2.646s-.194.288-.046.561c.148.272.637.747 1.053 1.227Z"
+            />
+          </svg>
+        </a>
+      </div>
+    </footer>
+
+  </body>
+</html>
